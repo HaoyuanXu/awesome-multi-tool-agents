@@ -114,7 +114,7 @@ flowchart LR
 ## 📑 Paper List
 
 <p align="center">
-  <a href="#browse-the-papers"><img alt="Collection: 247 works" src="https://img.shields.io/badge/Collection-247%20works-1f6feb?style=for-the-badge" /></a>
+  <a href="#browse-the-papers"><img alt="Collection: 248 works" src="https://img.shields.io/badge/Collection-248%20works-1f6feb?style=for-the-badge" /></a>
   <a href="#taxonomy"><img alt="Research dimensions: 6" src="https://img.shields.io/badge/Research%20dimensions-6-8b5cf6?style=for-the-badge" /></a>
   <a href="#browse-the-papers"><img alt="Topic sections: 8" src="https://img.shields.io/badge/Topic%20sections-8-0d9488?style=for-the-badge" /></a>
 </p>
@@ -124,7 +124,7 @@ flowchart LR
 
 | Year | Works |
 | --- | ---: |
-| **2026** | 61 |
+| **2026** | 62 |
 | **2025** | 110 |
 | **2024** | 57 |
 | **2023** | 17 |
@@ -143,7 +143,7 @@ flowchart LR
 | 🛡️ [Safety and Execution Control](#papers-safety) | 29 |
 | ⚡ [Efficiency under Resource Constraints](#papers-efficiency) | 23 |
 | 🌍 [Capability Completeness](#papers-capability-completeness) | 13 |
-| 🧪 [Benchmarks and Evaluation](#papers-benchmarks) | 45 |
+| 🧪 [Benchmarks and Evaluation](#papers-benchmarks) | 46 |
 | 🧑‍💻 [Applications and Open Problems](#papers-applications) | 35 |
 
 <a id="papers-foundations"></a>
@@ -447,6 +447,7 @@ flowchart LR
 <a id="papers-benchmarks-topological-complexity"></a>
 #### 📂 Topological Complexity
 
+- **[2026]** 📄 [PerspectiveGap: A Benchmark for Multi-Agent Orchestration Prompting](https://arxiv.org/abs/2606.08878) ![arXiv preprint](https://img.shields.io/badge/arXiv%20preprint-b31b1b?style=flat-square) · [💻 GitHub](https://github.com/WhymustIhaveaname/PerspectiveGap)
 - **[2026]** 📄 [Towards Reliable Benchmarking: A Contamination Free, Controllable Evaluation Framework for Multi-step LLM Function Calling](https://openreview.net/forum?id=UKYCJixSFt) ![ICLR](https://img.shields.io/badge/ICLR-2563eb?style=flat-square) · [💻 GitHub](https://github.com/megagonlabs/FuncBenchGen)
 - **[2026]** 📄 [TRAJECT-Bench: A Trajectory-Aware Benchmark for Evaluating Agentic Tool Use](https://iclr.cc/virtual/2026/poster/10009304) ![ICLR](https://img.shields.io/badge/ICLR-2563eb?style=flat-square) · [💻 GitHub](https://github.com/PengfeiHePower/TRAJECT-Bench)
 - **[2025]** 📄 [$M^3$-Bench: Multi-Modal, Multi-Hop, Multi-Threaded Tool-Using MLLM Agent Benchmark](https://arxiv.org/abs/2511.17729) ![arXiv preprint](https://img.shields.io/badge/arXiv%20preprint-b31b1b?style=flat-square) · [💻 GitHub](https://github.com/EtaYang10th/Open-M3-Bench)
@@ -597,6 +598,7 @@ flowchart LR
 | NESTFUL | Nested sequences of API calls | [📄 Paper](https://doi.org/10.18653/v1/2025.emnlp-main.1702) · [💻 GitHub](https://github.com/IBM/NESTFUL) |
 | OdysseyBench | Long-horizon office-application workflows | [📄 Paper](https://arxiv.org/abs/2508.09124) · [💻 GitHub](https://github.com/microsoft/OdysseyBench) |
 | OSWorld | Open-ended tasks in real computer environments | [📄 Paper](https://doi.org/10.52202/079017-1650) · [💻 GitHub](https://github.com/xlang-ai/OSWorld) |
+| PerspectiveGap | Assignment of information to sub-agent roles in multi-agent orchestration | [📄 Paper](https://arxiv.org/abs/2606.08878) · [💻 GitHub](https://github.com/WhymustIhaveaname/PerspectiveGap) |
 | RealWebAssist | Long-horizon web assistance with real users | [📄 Paper](https://doi.org/10.1609/aaai.v40i40.40742) · [💻 GitHub](https://github.com/SCAI-JHU/RealWebAssist) |
 | RoTBench | Robustness under tool-use perturbations | [📄 Paper](https://doi.org/10.18653/v1/2024.emnlp-main.19) · [💻 GitHub](https://github.com/Junjie-Ye/RoTBench) |
 | Seal-Tools | Tool-learning data and detailed tool-use evaluation | [📄 Paper](https://doi.org/10.1007/978-981-97-9434-8_29) · [💻 GitHub](https://github.com/fairyshine/Seal-Tools) |
